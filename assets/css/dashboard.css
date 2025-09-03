@@ -1,0 +1,9 @@
+
+body {
+    background: #fafafa;
+}
+.card {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
